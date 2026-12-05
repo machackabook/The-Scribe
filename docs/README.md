@@ -37,3 +37,10 @@ The source documents state that local worker execution on the user's device, aut
 - [Source register](provenance/SOURCE-REGISTER.md)
 
 Copyright and attribution: GAIA / NEXUS project materials; Cryptic News LLC public presentation rights reserved where applicable. Source-specific licenses and notices remain authoritative.
+
+## Preserved source documents
+
+- [GAIA Memory Autonomy — source copy](source-copies/GAIA-MEMORY-AUTONOMY.md) · canonical source: https://github.com/machackabook/Sovereign-Operating-System/blob/main/docs/GAIA-MEMORY-AUTONOMY.md
+- [Quine Local Mesh — source copy](source-copies/QUINE-LOCAL-MESH.md) · canonical source: https://github.com/machackabook/Sovereign-Operating-System/blob/main/docs/QUINE-LOCAL-MESH.md
+
+These are preserved documentation copies for discoverability. The original repository remains the canonical implementation source; compare source history before treating a copy as current.
